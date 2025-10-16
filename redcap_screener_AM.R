@@ -3,14 +3,13 @@ library(dplyr) #LOADING LIBRARY
 
 #PULLING IN RAW SPA REDCAP DATA!!
 load('/Volumes/Hera/Projects/SPA/scripts/redcap/spa_redcap.RData')
-yesterday <- read.csv('exclusions_am.csv')
 
 #making a new variable and assigning it 
 surveydata <- spa_redcap$data
 names(surveydata)
 
 #PIPING OUT WHAT WE WANT LOL, + trying to look for what we want without going to Redcap lol 
-names(surveydata) |> grep(pattern="asr", value = T)
+#names(surveydata) |> grep(pattern="asr", value = T)
 
 #unique() means ?
 #find new dataframe that is enroll ID and total exclusions
